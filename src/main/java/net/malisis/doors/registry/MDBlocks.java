@@ -171,7 +171,7 @@ public final class MDBlocks
 				new DoorDescriptor().sound("vanilla_door").openingTime(10).model("chalet_door"));
 		AUTOMATIC_DOOR = modDoor("automatic_door", metal(3), BlockSetType.IRON, new DoorDescriptor().movement("sliding_door").sound("glass_door")
 				.openingTime(8).model("automatic_door").translucent().proximity().autoClose(40));
-		SECURITY_DOOR = modDoor("security_door", metal(25), BlockSetType.IRON, new DoorDescriptor().movement("vault_door").sound("pneumatic_door")
+		SECURITY_DOOR = modDoor("security_door", metal(25), BlockSetType.IRON, new DoorDescriptor().sound("pneumatic_door")
 				.openingTime(20).model("security_door"));
 		SERVICE_DOOR = modDoor("service_door", metal(4), BlockSetType.IRON,
 				new DoorDescriptor().sound("iron_door").openingTime(9).model("service_door").translucent().autoClose(60));

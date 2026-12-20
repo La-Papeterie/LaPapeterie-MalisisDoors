@@ -7,7 +7,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A)
 ![Forge](https://img.shields.io/badge/Forge-47.x-E04E14)
 ![Java](https://img.shields.io/badge/Java-17-007396)
-![Version](https://img.shields.io/badge/version-1.3.0-6C5CE7)
+![Version](https://img.shields.io/badge/version-1.4.3-6C5CE7)
 ![Licence](https://img.shields.io/badge/licence-MIT-blue)
 
 Portage pour Minecraft 1.20.1 du mod Malisis’ Doors original d’Ordinastie. **Ce dépôt est bien la version 1.20.1, pas les anciennes sources 1.12.2.**
@@ -51,6 +51,7 @@ Portage pour Minecraft 1.20.1 du mod Malisis’ Doors original d’Ordinastie. *
 - **Digicode** sur les portes qui le proposent.
 - **Toquer** aux portes (touche K) et **sonnette** murale.
 - **Champ de force** créé avec son contrôleur.
+- **Portes de gare et de bâtiment** : porte automatique, porte blindée (un seul vantail lourd), porte de service à hublot et porte coupe-feu.
 
 ### ⚙️ Mécanismes
 - **Assembleur de portes** : interface de création et de modification (reprend les réglages d'une porte posée).
